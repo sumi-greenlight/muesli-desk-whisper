@@ -12,6 +12,18 @@ dist
 dist-ssr
 *.local
 
+# Environment variables
+.env
+.env.*
+
+# Secrets
+*.pem
+*.key
+*.p12
+credentials.json
+service-account*.json
+.npmrc
+
 # Editor directories and files
 .vscode/*
 !.vscode/extensions.json
